@@ -25,5 +25,5 @@ date-released: "2026-12-21"
 repository-code: "https://github.com/jjsostrecortes/Lava-Tube-ATI"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.0000000
+    value: 10.5281/zenodo.25505985
     description: Archived release on Zenodo
