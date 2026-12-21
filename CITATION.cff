@@ -22,7 +22,7 @@ keywords:
   - thermal infrared
 version: 1.0.0
 date-released: "2026-12-21"
-repository-code: "https://github.com/jjsostrecortes/REPO-NAME"
+repository-code: "https://github.com/jjsostrecortes/Lava-Tube-ATI"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.0000000
