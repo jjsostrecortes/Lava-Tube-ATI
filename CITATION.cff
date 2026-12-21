@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Lava Tube Apparent Thermal Inertia (ATI) Pipelines"
+type: software
+authors:
+  - family-names: Sostre-Cortes
+    given-names: Jelis
+    affiliation: Georgia Institute of Technology
+    orcid: "https://orcid.org/0009-0007-6255-1122"
+abstract: >-
+  Python pipelines that compute apparent thermal inertia (ATI) of lava tube
+  terrain from Landsat 8/9 Level-1 day/night pairs (single-channel land
+  surface temperature with ERA5 water vapour, Liang broadband albedo) and from
+  co-registered UAV thermal and multispectral mosaics, with background
+  normalization, as used for Pisgah Crater, California, and Tabernacle Hill,
+  Utah.
+keywords:
+  - lava tubes
+  - apparent thermal inertia
+  - Landsat
+  - UAV
+  - thermal infrared
+version: 1.0.0
+date-released: "2026-12-21"
+repository-code: "https://github.com/jjsostrecortes/REPO-NAME"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.0000000
+    description: Archived release on Zenodo

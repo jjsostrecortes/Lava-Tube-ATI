@@ -1,0 +1,39 @@
+# Copy to config.yaml and point the paths at your copy of the data.
+# Relative paths are read from this file's folder. Set LAVA_TUBE_ATI_CONFIG
+# to use a config file somewhere else.
+#
+# The Landsat pipeline takes its inputs on the command line instead; see README.md.
+
+# UAV sites run with uav/registration.py and uav/run_drone_ati.py --preset <code>.
+# These layers are tied to the surveyed GCPs through the visible orthomosaic.
+uav_sites:
+  GC:
+    label: Glove Cave
+    day: data/pisgah/GloveCave_day.tif        # Mavic 3T thermal mosaic, degrees C
+    night: data/pisgah/GloveCave_night.tif
+    ms: data/pisgah/MS_GloveCave.tif          # Mavic 3M mosaic, bands G, R, RE, NIR
+    visible: data/pisgah/Glove_visortho.tif
+    gcp: data/pisgah/2024_10_29_Glove_GCP.csv
+    reflectance_scale: 10                     # panel reflectance stored as 0.051 instead of 0.51
+  SB:
+    label: SB Cave
+    day: data/pisgah/SB_day.tif
+    night: data/pisgah/SB_night.tif
+    ms: data/pisgah/MS_SBCave.tif
+    visible: data/pisgah/SB_visortho.tif
+    gcp: data/pisgah/2024_10_29_SBCave_GCP.csv
+    reflectance_scale: 10
+
+# Tabernacle sites run with uav/prepare_inputs.py, then uav/run_tabernacle_ati.py.
+# No GCPs were surveyed for these pairs, so the day thermal mosaic is the reference.
+tabernacle_sites:
+  Loc1A:
+    label: "Loc1A  14:29 - 05:12"
+    day: data/tabernacle/09-1429-Loc1A.tif
+    night: data/tabernacle/09-512-Loc1A.tif
+    ms: data/tabernacle/09-Loc1A-Green.tif
+  Loc1B:
+    label: "Loc1B  15:49 - 05:37"
+    day: data/tabernacle/09-1549-Loc1B.tif
+    night: data/tabernacle/09-537-Loc1B.tif
+    ms: data/tabernacle/09-Loc1B-Green.tif

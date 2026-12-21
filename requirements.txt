@@ -1,0 +1,10 @@
+numpy
+scipy
+rasterio
+affine
+xarray
+netCDF4
+matplotlib
+pyyaml
+# optional: only for water_vapor.fetch_era5_tcwv_day
+# cdsapi
