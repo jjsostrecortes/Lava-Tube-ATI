@@ -26,7 +26,7 @@ pip install -r requirements.txt
 |---|---|
 | Landsat Level-1 scenes | [USGS EarthExplorer](https://earthexplorer.usgs.gov/). Scene IDs are listed below. |
 | ERA5 total column water vapour (`tcwv`), daily mean | [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/) |
-| UAV ATI maps (GeoTIFF) and the background normalization polygons | Zenodo data record (DOI to be added) |
+| UAV ATI maps (GeoTIFF) and the background normalization polygons | Zenodo data record (https://doi.org/10.5281/zenodo.25504070) |
 | UAV thermal, multispectral and visible orthomosaics; GCP surveys | Not public. The UAV commands below need them. |
 
 UAV flights: Pisgah Crater on 29 October 2024 (Glove Cave and SB Cave); Tabernacle Hill on 9 May 2025 (Loc 1 and Loc 2). The code site names for those flights are Loc1A and Loc1B. Flight times are listed in Table S1 of the paper.
